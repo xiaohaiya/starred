@@ -1,6 +1,6 @@
 {
     "status": "success",
-    "updated_at": "2026-12-12 18:00:17",
+    "updated_at": "2026-12-13 00:00:17",
     "processed_snapshots": {
         "2025062415": true,
         "2025062416": true,
@@ -808,7 +808,8 @@
         "2026121200": true,
         "2026121206": true,
         "2026121212": true,
-        "2026121218": true
+        "2026121218": true,
+        "2026121300": true
     },
     "map": {
         "ebookfoundation\/free-programming-books": 13491895,
@@ -18212,5 +18213,5 @@
             "file": "data\/repos\/720999514.json"
         }
     },
-    "snapshot_count": 807
+    "snapshot_count": 808
 }
